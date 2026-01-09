@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin:0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+button{
+    /* margin-left: 150px; */
+    color: yellow;
+    background-color: black;
+    border-radius: 10px;
+    border: none;
+    /* display:inline-block ; */
+    padding: 15px 15px;
+    cursor: pointer;
+    width: 90%;
+    font-size: 1rem;
+
+}
+.container{
+
+    border-radius: 30px;
+    width:600px;
+    margin-left: 30px;
+    display: flex;
+    
+    flex-direction: column;
+    background-image: url("https://plus.unsplash.com/premium_photo-1675034047900-e47619908f24?q=80&w=2564&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+ align-items: center;
+ background-size: 300px 300px;
+
+
+}
+h1{
+    color:yellow;
+    font-weight: bold;
+}
+p{
+    color: yellow;
+}
+form select,button,input{
+width: 100%;
+    border: none;
+    border-radius: 6px;
+
+}
+form input{
+    border: 1px solid black;
+    height: 2rem;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+.select-container img{
+max-width: 2.5rem;
+}
+.select-container{
+    display: flex;
+    width: 8rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.5rem;
+    border: 1px solid grey;
+
+}
+form select{
+    font-size: 1rem;
+    width: auto;
+    
+    margin-top: 3px;
+    
+
+}
+.msg{
+    text-align: center;
+    color: yellow;
+    font-size: 20px;
+
+}
